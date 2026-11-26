@@ -1,28 +1,28 @@
 class Ghostrow < Formula
   desc "Realistic, consistent test data from your database schema"
   homepage "https://ghostrow.com"
-  version "1.0.1"
+  version "1.0.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.1/ghostrow-1.0.1-macos-arm64.tar.gz"
-      sha256 "93930c065b006177b9e1aba3cbf442214fbf810f94c73aedee0a941e2618cbd0"
+      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.2/ghostrow-1.0.2-macos-arm64.tar.gz"
+      sha256 "b460a2b71c0c9438116fbbd2f52123f4a54cc5a37838b26b5d1bcbef041cf43d"
     end
     on_intel do
-      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.1/ghostrow-1.0.1-macos-x64.tar.gz"
-      sha256 "1e6c7b8f040bee99aabb024978e028208db935918ee5dc13eb1866e4c2b6fe0a"
+      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.2/ghostrow-1.0.2-macos-x64.tar.gz"
+      sha256 "22b7621fc1bb6593dd06c1e94fc2a3937f623a3ad83149d1e24758364b4d112c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.1/ghostrow-1.0.1-linux-arm64.tar.gz"
-      sha256 "111ba69d740691a73653607283cf45ce37351493b6d11db37d5bf21136a4c948"
+      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.2/ghostrow-1.0.2-linux-arm64.tar.gz"
+      sha256 "2c1e800f2c7a13ca43e4149d6a3be34e3e168c59b76dd92bd3d6b2f9effa1942"
     end
     on_intel do
-      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.1/ghostrow-1.0.1-linux-x64.tar.gz"
-      sha256 "c85b8d3fa90c079fb843d7e55e51ac59b0d6fe1331a01a23613c07569ba64535"
+      url "https://github.com/ghostrowlabs/ghostrow/releases/download/v1.0.2/ghostrow-1.0.2-linux-x64.tar.gz"
+      sha256 "61b9886c0667ef99ca5c136d05ddad04d324f9852b57e0c7597ec066dbfa343d"
     end
   end
 
